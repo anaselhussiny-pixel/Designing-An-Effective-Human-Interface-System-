@@ -1,0 +1,6 @@
+{
+  "name": "Madar — Human Interface System",
+  "description": "User-Centered Human Interface for E-commerce Interactive Systems with Cloud SQL PostgreSQL, usability testing lab, UCD methodology, and downloadable HTML, CSS, JavaScript, Java, SQL, and documentation files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
